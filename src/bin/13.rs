@@ -1,6 +1,6 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2020::solution!(119_usize, 1_106_724_616_194_525_usize);
+advent_of_code::solution!(119_usize, 1_106_724_616_194_525_usize);
 
 fn parse_lines_part_1(lines: &[&str]) -> (usize, Vec<usize>) {
     let time = lines[0].parse::<usize>().unwrap();
@@ -83,7 +83,7 @@ impl Parts for Solution {
 mod test {
     use std::sync::LazyLock;
 
-    use advent_of_code_2020::shared::solution::read_file_examples;
+    use advent_of_code::solution::read_file_examples;
 
     use crate::DAY;
 
@@ -95,7 +95,7 @@ mod test {
 
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::test::get_example;
@@ -120,7 +120,7 @@ mod test {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::test::get_example;

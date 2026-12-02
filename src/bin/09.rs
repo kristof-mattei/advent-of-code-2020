@@ -1,7 +1,7 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 
-advent_of_code_2020::solution!(138_879_426_u64, 23_761_694_u64);
+advent_of_code::solution!(138_879_426_u64, 23_761_694_u64);
 
 fn find_sum_of_2_is(sum: u64, rest: &[u64]) -> Result<(), String> {
     let mut missing_to_value: HashMap<u64, u64> = HashMap::new();
@@ -95,7 +95,7 @@ mod tests {
 
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::slide_until_sum_of_any_2_in_last_x_is_not_current_value;
@@ -123,7 +123,7 @@ mod tests {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::find_contiguous_set_of_numbers_that_sum_up_to;

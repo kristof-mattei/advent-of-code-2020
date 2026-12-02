@@ -1,6 +1,6 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2020::solution!(951_u32, 653_u32);
+advent_of_code::solution!(951_u32, 653_u32);
 
 fn parse_seat(seat_line: &str) -> (u32, u32) {
     const LOWER_BITS_ROW: u32 = 0;
@@ -77,7 +77,7 @@ impl Parts for Solution {
 mod tests {
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::parse_seat;
@@ -118,7 +118,7 @@ mod tests {
     #[cfg(test)]
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::parse_seat;

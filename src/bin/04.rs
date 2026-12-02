@@ -1,5 +1,5 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
-advent_of_code_2020::solution!(200_usize, 116_usize);
+use advent_of_code::{PartSolution, Parts};
+advent_of_code::solution!(200_usize, 116_usize);
 
 #[derive(Default, Debug)]
 struct Passport {
@@ -222,7 +222,7 @@ impl Parts for Solution {
 mod tests {
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
 
         #[test]
         fn outcome() {
@@ -233,7 +233,7 @@ mod tests {
     #[cfg(test)]
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
 
         use crate::{Passport, parse_line_group};
 

@@ -1,7 +1,7 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 
-advent_of_code_2020::solution!(620_usize, 727_usize);
+advent_of_code::solution!(620_usize, 727_usize);
 
 struct RuleWithPasswordPart1 {
     min: u32,
@@ -106,7 +106,7 @@ impl Parts for Solution {
 mod tests {
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
 
         #[test]
         fn outcome() {
@@ -116,7 +116,7 @@ mod tests {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
 
         #[test]
         fn outcome() {
