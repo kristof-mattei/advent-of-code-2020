@@ -9,6 +9,7 @@ buildcache
 cinstrument
 cliffignore
 ctarget
+deque
 dorny
 endfor
 endmacro
@@ -19,10 +20,10 @@ grcov
 haircolor
 headgreen
 idents
+kjanat
 kristof
 lintian
 mattei
-mimalloc
 mkhl
 monomorphization
 multiplatform
@@ -34,10 +35,12 @@ pkgs
 postprocessors
 profraw
 pyflakes
+qlty
+qltysh
 rawfile
 retag
 retagging
-rhysd
+retags
 rustflags
 samply
 sccache
@@ -47,6 +50,7 @@ skopeo's
 slurpfile
 startswith
 striptags
+supertrait
 taiki
 targetplatformdash
 telem
@@ -62,3 +66,4 @@ usernamehw
 vadimcn
 whut
 zizmor
+zizmor's
