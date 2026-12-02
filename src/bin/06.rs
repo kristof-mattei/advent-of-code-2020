@@ -1,7 +1,7 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 
-advent_of_code_2020::solution!(6521_u32, 3305_u32);
+advent_of_code::solution!(6521_u32, 3305_u32);
 
 fn parse_group_of_answers(group: &[String]) -> u32 {
     let mut answers: Vec<char> = Vec::new();
@@ -87,7 +87,7 @@ impl Parts for Solution {
 mod tests {
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::parse_group_of_answers;
@@ -140,7 +140,7 @@ mod tests {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::count_of_questions_answered_by_everybody;

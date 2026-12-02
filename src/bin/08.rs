@@ -1,7 +1,7 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashSet;
 
-advent_of_code_2020::solution!(1584_isize, 920_isize);
+advent_of_code::solution!(1584_isize, 920_isize);
 
 #[derive(PartialEq, Eq, Debug, Clone, Copy)]
 pub enum Operation {
@@ -137,7 +137,7 @@ mod tests {
 
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::{Ended, Operation, execute_until_same_line_reached, parse_lines};
@@ -240,7 +240,7 @@ mod tests {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::{Ended, build_new_vector, execute_until_same_line_reached, parse_lines};

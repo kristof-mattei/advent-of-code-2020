@@ -2,10 +2,10 @@ use core::fmt;
 use std::cell::RefCell;
 use std::rc::Rc;
 
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 
-advent_of_code_2020::solution!(272_u32, 172_246_u32);
+advent_of_code::solution!(272_u32, 172_246_u32);
 
 #[derive(Default, Debug)]
 pub struct Bag {
@@ -175,7 +175,7 @@ mod tests {
 
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::{count_parents, parse_bag_line, parse_bags};
@@ -338,7 +338,7 @@ mod tests {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::{count_bags_recursive, parse_bag_line, parse_bags};

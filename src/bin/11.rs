@@ -1,8 +1,8 @@
 use std::fmt::Display;
 
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2020::solution!(2406_usize, 2149_usize);
+advent_of_code::solution!(2406_usize, 2149_usize);
 
 #[derive(PartialEq, Eq)]
 struct Board {
@@ -525,7 +525,7 @@ impl Parts for Solution {
 mod test {
     use std::sync::LazyLock;
 
-    use advent_of_code_2020::shared::solution::read_file_examples;
+    use advent_of_code::solution::read_file_examples;
 
     use super::Board;
     use crate::DAY;
@@ -553,7 +553,7 @@ mod test {
 
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::test::{get_example, pretty_print};
@@ -610,7 +610,7 @@ mod test {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::test::{get_example, pretty_print};

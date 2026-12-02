@@ -1,7 +1,7 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 
-advent_of_code_2020::solution!(1820_u32, 3_454_189_699_072_u64);
+advent_of_code::solution!(1820_u32, 3_454_189_699_072_u64);
 
 fn calculate_possibilities(mut input: Vec<u32>) -> u64 {
     input.sort_unstable();
@@ -93,7 +93,7 @@ mod tests {
 
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::calculate_step_up_differences;
@@ -136,7 +136,7 @@ mod tests {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::calculate_possibilities;

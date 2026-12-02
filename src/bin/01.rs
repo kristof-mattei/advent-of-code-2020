@@ -1,7 +1,7 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashSet;
 
-advent_of_code_2020::solution!(1_019_571_i32, 100_655_544_i32);
+advent_of_code::solution!(1_019_571_i32, 100_655_544_i32);
 
 fn k_sums_unsorted(mut nums: Vec<i32>, target: i32, k: usize) -> Vec<Vec<i32>> {
     nums.sort_unstable();
@@ -92,7 +92,7 @@ impl Parts for Solution {
 mod tests {
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
         use pretty_assertions::assert_eq;
 
         use crate::k_sums_unsorted;
@@ -117,7 +117,7 @@ mod tests {
 
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
         use pretty_assertions::assert_eq;
 
         use crate::k_sums_unsorted;

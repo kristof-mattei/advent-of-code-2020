@@ -1,6 +1,6 @@
-use advent_of_code_2020::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2020::solution!(191_u32, 1_478_615_040_u32);
+advent_of_code::solution!(191_u32, 1_478_615_040_u32);
 
 fn descent_and_go_right(
     lines: &[String],
@@ -53,7 +53,7 @@ impl Parts for Solution {
 mod tests {
     mod part_1 {
 
-        use advent_of_code_2020::test_part_1;
+        use advent_of_code::test_part_1;
 
         #[test]
         fn outcome() {
@@ -62,7 +62,7 @@ mod tests {
     }
     mod part_2 {
 
-        use advent_of_code_2020::test_part_2;
+        use advent_of_code::test_part_2;
 
         #[test]
         fn outcome() {

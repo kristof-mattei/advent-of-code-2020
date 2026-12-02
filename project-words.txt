@@ -9,7 +9,6 @@ buildcache
 cinstrument
 cliffignore
 ctarget
-deque
 dorny
 endfor
 endmacro
